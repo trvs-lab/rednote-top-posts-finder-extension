@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "XHS Top Post Finder",
+  "version": "0.1.0",
+  "description": "在小红书博主主页统计点赞最高、收藏最高、评论最高的帖子。",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://www.xiaohongshu.com/*"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "XHS Top Post Finder",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png"
+    }
+  }
+}

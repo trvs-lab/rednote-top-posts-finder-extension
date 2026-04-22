@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>XHS Top Post Finder</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="panel hero-panel">
+        <div class="brand-row">
+          <img class="brand-icon" src="icons/icon48.png" alt="XHS Top Finder" />
+          <div class="brand-copy">
+            <h1>Top Post Finder</h1>
+            <p>像系统工具一样，快速筛出小红书互动 Top10</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel control-panel">
+        <p class="section-title">统计范围</p>
+        <p class="section-subtitle">默认只统计点赞。开启增强采集后，会同时抓取收藏和评论。</p>
+
+        <label class="toggle-row" for="needDetail">
+          <div>
+            <p class="toggle-title">同时统计收藏 + 评论 Top10</p>
+            <p class="toggle-hint">开启后会逐条点开帖子读取（更慢）</p>
+          </div>
+          <input id="needDetail" type="checkbox" class="switch" />
+        </label>
+      </section>
+
+      <section class="panel action-panel">
+        <div class="action-row">
+          <button id="runBtn" type="button">开始统计</button>
+          <button id="exportBtn" type="button" class="secondary-btn" disabled>导出 CSV</button>
+        </div>
+        <p id="status" class="status">等待开始</p>
+      </section>
+
+      <section id="summary" class="panel summary hidden"></section>
+      <section id="resultCards" class="cards hidden"></section>
+
+      <p class="footnote">支持用户主页与发现页，可随时点击“停止”。</p>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
