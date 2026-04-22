@@ -26,7 +26,7 @@ Chrome 插件：在小红书网页端自动滚动采集帖子，并统计互动�
 1. 打开 Chrome：`chrome://extensions`
 2. 开启右上角“开发者模式”
 3. 点击“加载已解压的扩展程序”
-4. 选择本项目目录：`~/Desktop/projects/xhs-top-post-finder-extension`
+4. 选择本项目目录
 
 ## 使用
 
